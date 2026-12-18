@@ -46,7 +46,7 @@
   // The following are automatically deduced by the compiler
   // and are not intended to be set manually. These include
   // EXTENDED_COMPLEX_REDUCE_TEST_DEPTH and EXTENDED_COMPLEX_NOINLINE.
-  // They may need to be adjusted when using (an)other compiler(s).
+  // They may need to be adjusted when using other compilers.
 
   #if defined(__clang__)
     #if defined __has_feature && __has_feature(thread_sanitizer)

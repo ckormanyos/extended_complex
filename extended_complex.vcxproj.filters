@@ -8,6 +8,9 @@
     <Filter Include="Source Files\example">
       <UniqueIdentifier>{d03de05c-9e6b-4fea-9be1-c12d9fecf5ef}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\concurrency">
+      <UniqueIdentifier>{ce212409-be75-48ac-b1da-b7cc60dafe33}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="extended_complex.h">
@@ -19,8 +22,8 @@
     <ClInclude Include="util.h">
       <Filter>Source Files</Filter>
     </ClInclude>
-    <ClInclude Include="stopwatch.h">
-      <Filter>Source Files</Filter>
+    <ClInclude Include="concurrency\stopwatch.h">
+      <Filter>Source Files\concurrency</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
