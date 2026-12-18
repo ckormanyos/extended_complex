@@ -79,9 +79,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="concurrency\stopwatch.h" />
     <ClInclude Include="example\zeta_detail.h" />
     <ClInclude Include="extended_complex.h" />
-    <ClInclude Include="stopwatch.h" />
     <ClInclude Include="util.h" />
   </ItemGroup>
   <ItemGroup>
